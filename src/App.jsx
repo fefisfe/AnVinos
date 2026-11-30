@@ -1,4 +1,3 @@
-// 1. Cambiá la importación de react-router-dom:
 import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import { BarraNavegacion } from './components/BarraNavegacion';
 import { Inicio } from './pages/Inicio';
@@ -10,7 +9,6 @@ export function App() {
   const { tema } = useCarrito();
 
   return (
-    // 2. Reemplazá BrowserRouter por Router
     <Router>
       <div 
         style={{ 
