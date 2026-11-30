@@ -2,7 +2,7 @@ import { useObtenerVinos } from '../hooks/useObtenerVinos';
 import { TarjetaVino } from '../components/TarjetaVino';
 
 export const Catalogo = () => {
-  const { datos: vinos, cargando, error } = useObtenerVinos('https://api.sampleapis.com/wines/reds');
+  const { datos: vinos, cargando, error } = useObtenerVinos('/api/wines/reds');
 
   if (cargando) return <h3 style={{ textAlign: 'center', margin: '3rem' }}>Cargando vinos de An Vinos...</h3>;
   if (error) return <h3 style={{ textAlign: 'center', color: 'red', margin: '3rem' }}>Error: {error}</h3>;
